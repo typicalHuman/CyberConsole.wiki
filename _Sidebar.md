@@ -3,7 +3,7 @@
 
 * [Introduction](Introduction)
 * [Parameters](IParameter)
-  * [Parameter\<T\>](Generic Parameter)
-  * [IParameterParser\<T\>](Generic IParameterParser)
+  * [Parameter\<T\>](https://github.com/typicalHuman/CyberConsole/wiki/Generic-Parameter)
+  * [IParameterParser\<T\>](https://github.com/typicalHuman/CyberConsole/wiki/Generic-IParameterParser)
 
   
