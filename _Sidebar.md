@@ -3,6 +3,6 @@
 
 * [Introduction](Introduction)
 * [Parameters](IParameter)
-  * [Generic Parameter](Parameter<T>)
+  * [Generic Parameter](Parameter\<T\>)
 
   
