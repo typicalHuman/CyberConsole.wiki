@@ -1,0 +1,1 @@
+# [IParameterParser \<T\>](https://github.com/typicalHuman/CyberConsole/blob/master/Command/Scripts/Interfaces/IParameterParser.cs)
