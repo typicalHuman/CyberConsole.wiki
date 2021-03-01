@@ -3,6 +3,7 @@
 
 * [Introduction](Introduction)
 * [Parameters](IParameter)
-  * [Generic Parameter](Parameter\<T\>)
+  * [Parameter\<T\>](Generic Parameter)
+  * [IParameterParser\<T\>](Generic IParameterParser)
 
   
